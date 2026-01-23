@@ -34,7 +34,7 @@ Escenario: Selección exitosa de fecha en calendario
 * Contacto: dasabo30@gmail.com
 * Entregar a: gestion.conocimiento@sqasa.co
 
-## 📊 Informe de Calidad (SonarQube)
+## 📊 Informe de Calidad (SonarQube)/Serenity
 
 Se realizó el análisis estático de código obteniendo los siguientes resultados:
 
@@ -47,9 +47,15 @@ Se realizó el análisis estático de código obteniendo los siguientes resultad
 > src/test/resources/evidence de este repositorio.
 > ![Reporte de SonarQube](src/test/resources/evidence/sonarqube_report_fisrt.png)
 
+## Serenity
+> ![Reporte de Serenity](src/test/resources/evidence/serenity_dashboard_overview.png)
+> ![Reporte de Serenity](src/test/resources/evidence/serenity_key_statistics.png)
+> ![Reporte de Serenity](src/test/resources/evidence/serenity_feature_coverage.png)
+
 ## 🛠️ Ejecución
 
 Para correr las pruebas localmente:
 
 1. ./gradlew clean test
-2. El reporte de Serenity se generará en: target/site/serenity/index.html
+2. ./gradlew clean test aggregate
+3. El reporte de Serenity se generará en: target/site/serenity/index.html
