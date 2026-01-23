@@ -49,8 +49,6 @@ Se realizó el análisis estático de código obteniendo los siguientes resultad
 
 ## Serenity
 > ![Reporte de Serenity](src/test/resources/evidence/serenity_dashboard_overview.png)
-> ![Reporte de Serenity](src/test/resources/evidence/serenity_key_statistics.png)
-> ![Reporte de Serenity](src/test/resources/evidence/serenity_feature_coverage.png)
 
 ## 🛠️ Ejecución
 
